@@ -1,0 +1,2 @@
+# GoreliOlasilikProje
+Göreli Olasılık Projesi
